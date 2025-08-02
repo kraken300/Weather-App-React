@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import WeatherCard from './components/components/WeatherCard';
 
 const API_KEY = "31e31ed7bae8e03c8e190ff01b171221";
 
@@ -29,13 +30,7 @@ function App() {
         placeholder="City name"
       />
       <button onClick={fetchWeather} className="bg-blue-500 text-white px-4 py-2 mt-2">Search</button>
-      {weather && (
-        <div className="mt-4">
-          <h1>{weather.name}</h1>
-          <p>{weather.main.temp}°C</p>
-          <p>{weather.weather[0].description}</p>
-        </div>
-      )}
+      {weather && <WeatherCard weather={weather} />}
     </div>
   )
 }
