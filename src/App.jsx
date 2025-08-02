@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import WeatherCard from './components/components/WeatherCard';
 
-const API_KEY = "31e31ed7bae8e03c8e190ff01b171221";
+const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
 function App() {
   const [city, setCity] = useState("");
